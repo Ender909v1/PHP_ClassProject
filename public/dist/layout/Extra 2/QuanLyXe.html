@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XE Ô TÔ CŨ - Mua Bán Xe Ô Tô Cũ Chất Lượng</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="QuanLyXe.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="fas fa-car me-2 fs-3"></i>
+                <span class="fs-4">XE Ô TÔ CŨ</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="#">TRANG CHỦ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">XE CŨ BÁN</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">BÁN XE CỦA BẠN</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">TƯ VẤN TÀI CHÍNH</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">LIÊN HỆ</a></li>
+                </ul>
+                <div class="ms-3 text-end">
+                    <small class="text-muted">Hotline:</small><br>
+                    <strong class="text-danger">0911 224 567</strong>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero d-flex align-items-center text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-3">MUA BÁN XE Ô TÔ CŨ</h1>
+            <p class="lead mb-4">Tìm kiếm xe chất lượng với giá tốt nhất!</p>
+            <div class="d-flex justify-content-center gap-3">
+                <button class="btn btn-red btn-lg px-5">XEM XE NGAY</button>
+                <button class="btn btn-outline-light btn-lg px-5">BÁN XE CỦA BẠN</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Filters -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h3 class="mb-4 fw-bold">TÌM NỔI BẬT</h3>
+            <div class="row g-4">
+                <!-- Filters -->
+                <div class="col-lg-3">
+                    <div class="bg-white p-4 rounded shadow-sm">
+                        <div class="mb-3">
+                            <label class="form-label">Hãng Xe</label>
+                            <select class="form-select">
+                                <option>Tất cả</option>
+                                <option>Toyota</option>
+                                <option>Honda</option>
+                                <option>Mazda</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Dòng Xe</label>
+                            <select class="form-select">
+                                <option>Tất cả</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Năm Sản Xuất</label>
+                            <select class="form-select">
+                                <option>Tất cả</option>
+                            </select>
+                        </div>
+
+                        <!-- Price Range -->
+                        <div class="mb-4">
+                            <label class="form-label">Khoảng Giá</label>
+                            <input type="range" class="form-range filter-slider" min="0" max="100" value="50">
+                            <div class="d-flex justify-content-between small">
+                                <span>0</span>
+                                <span>50 Triệu</span>
+                            </div>
+                        </div>
+
+                        <!-- Mileage -->
+                        <div class="mb-4">
+                            <label class="form-label">Số Km</label>
+                            <input type="range" class="form-range filter-slider" min="0" max="100" value="40">
+                            <div class="d-flex justify-content-between small">
+                                <span>0 Km</span>
+                                <span>80 Km</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-red w-100 py-3 fw-bold">TÌM KIẾM</button>
+                    </div>
+                </div>
+
+                <!-- Featured Cars -->
+                <div class="col-lg-9">
+                    <div class="row g-4">
+                        <!-- Car 1 -->
+                        <div class="col-md-4">
+                            <div class="card car-card h-100 shadow-sm">
+                                <img src="https://picsum.photos/id/201/400/250" class="card-img-top" alt="Toyota Vios">
+                                <div class="card-body">
+                                    <h6 class="card-title">Toyota Vios 2018</h6>
+                                    <p class="price fs-5 mb-1">435 Triệu</p>
+                                    <small class="text-muted">17.6 triệu/km • 67.13 lít/100km</small>
+                                    <button class="btn btn-outline-danger w-100 mt-3">XEM CHI TIẾT</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Car 2 -->
+                        <div class="col-md-4">
+                            <div class="card car-card h-100 shadow-sm">
+                                <img src="https://picsum.photos/id/1015/400/250" class="card-img-top" alt="Honda CR-V">
+                                <div class="card-body">
+                                    <h6 class="card-title">Honda CR-V 2017</h6>
+                                    <p class="price fs-5 mb-1">720 Triệu</p>
+                                    <small class="text-muted">12.6 triệu/km • 67.39 lít/100km</small>
+                                    <button class="btn btn-outline-danger w-100 mt-3">XEM CHI TIẾT</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Car 3 -->
+                        <div class="col-md-4">
+                            <div class="card car-card h-100 shadow-sm">
+                                <img src="https://picsum.photos/id/870/400/250" class="card-img-top" alt="Mazda 3">
+                                <div class="card-body">
+                                    <h6 class="card-title">Mazda 3 2019</h6>
+                                    <p class="price fs-5 mb-1">580 Triệu</p>
+                                    <small class="text-muted">12.0 triệu/km • 67.73 lít/100km</small>
+                                    <button class="btn btn-outline-danger w-100 mt-3">XEM CHI TIẾT</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-5">
+        <div class="container">
+            <h3 class="text-center fw-bold mb-5">TẠI SAO CHỌN CHÚNG TÔI?</h3>
+            <div class="row text-center g-5">
+                <div class="col-md-4">
+                    <div class="mb-3">
+                        <i class="fas fa-shield-alt fa-4x text-danger"></i>
+                    </div>
+                    <h5>Xe Đã Kiểm Dịch Chất Lượng</h5>
+                    <p class="text-muted">Tất cả xe đều được kiểm tra kỹ lưỡng trước khi bán.</p>
+                </div>
+                <div class="col-md-4">
+                    <div class="mb-3">
+                        <i class="fas fa-handshake fa-4x text-danger"></i>
+                    </div>
+                    <h5>Hỗ Trợ Trả Góp Lãi Suất Thấp</h5>
+                    <p class="text-muted">Lãi suất hấp dẫn, thủ tục nhanh chóng.</p>
+                </div>
+                <div class="col-md-4">
+                    <div class="mb-3">
+                        <i class="fas fa-truck fa-4x text-danger"></i>
+                    </div>
+                    <h5>Mua Bán Dễ Dàng, Nhanh Chóng</h5>
+                    <p class="text-muted">Đội ngũ tư vấn chuyên nghiệp hỗ trợ 24/7.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h3 class="text-center fw-bold mb-5">PHẢN HỒI KHÁCH HÀNG</h3>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" class="rounded-circle me-3"
+                                    width="60" alt="">
+                                <div>
+                                    <h6>Anh Hải, TP.HCM</h6>
+                                </div>
+                            </div>
+                            <p class="fst-italic">"Mua xe ô tô đã rất hài lòng, xe chất lượng với giá phải chăng. Dịch
+                                vụ chuyên nghiệp!"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle me-3"
+                                    width="60" alt="">
+                                <div>
+                                    <h6>Chị Lan, Hà Nội</h6>
+                                </div>
+                            </div>
+                            <p class="fst-italic">"Tôi đã bán xe cũ của mình nhanh chóng, thủ tục đơn giản và tư vấn rất
+                                tận tình."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h5>THÔNG TIN LIÊN HỆ</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Đường ABC, TP.HCM</li>
+                        <li><i class="fas fa-phone"></i> 0911 224 567</li>
+                        <li><i class="fas fa-envelope"></i> info@xetocu.com</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>HỖ TRỢ NHANH</h5>
+                    <ul class="list-unstyled">
+                        <li>Giá Tham Khảo</li>
+                        <li>Hướng Dẫn Mua Bán</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>DỊCH VỤ</h5>
+                    <ul class="list-unstyled">
+                        <li>Xe Cũ Bán</li>
+                        <li>Bán Xe Cũ Của Bạn</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>KẾT NỐI VỚI CHÚNG TÔI</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-light"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-youtube fa-2x"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-twitter fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center text-muted">
+                © 2026 XE Ô TÔ CŨ. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

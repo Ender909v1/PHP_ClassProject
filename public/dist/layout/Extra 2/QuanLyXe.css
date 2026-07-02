@@ -1,0 +1,43 @@
+:root {
+    --primary-red: #e30613;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--primary-red) !important;
+}
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/public/img/Banner.jpg') center/cover no-repeat;
+    height: 500px;
+    color: white;
+}
+
+.car-card {
+    transition: all 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+.btn-red {
+    background-color: var(--primary-red);
+    border: none;
+    color: white;
+}
+
+.btn-red:hover {
+    background-color: #c0040f;
+    color: white;
+}
+
+.price {
+    color: var(--primary-red);
+    font-weight: bold;
+}
+
+.filter-slider {
+    accent-color: var(--primary-red);
+}
